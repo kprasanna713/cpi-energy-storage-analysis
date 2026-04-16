@@ -1,0 +1,166 @@
+﻿Storage Asset ID,Storage Asset Name,Local Name,Status,City,Market,State,Sector,Storage Sector,Other SubSectors,Announcement date,Permitting / Regulatory Approval Date,Financing Date,Completion / Commissioning Date,Installation Start Date,Abandonment / Suspension / Decommissioning Date,Abstract,Description,Application,Technology,Total energy storage capacity (MWh),Total storage power output (MW),Total value (USD)m,Local total value (m),Currency,Distributed generation - Total (MW),Distributed generation - Solar (MW),Distributed generation - Diesel (MW),Distributed generation - Wind (MW),Distributed generation - Hydro (MW),Distributed generation - Biomass (MW),Distributed generation - Other (MW),Owners,Investors,Developers,Battery Providers,Equipment Providers,Grid Operators,Meter Data Providers,Other Participants,Power Electronics Providers,System Integrators,Utility
+14605,Jiangsu Linyang Energy Bengbu Wuhe Solar Wind Energy Storage Project,林洋能源蚌埠五河县风光储一体化项目配套540MW/1080MWh储能电站,Financing secured / under construction,Wuhe County/五河县,China,Anhui,Energy Storage,Grid-scale Storage,,16/07/2021,,20/02/2022,,,,"540MW/1080MWh battery energy storage project located in Wuhe County, Bengbu City, Anhui Province, China and developed by Jiangsu Linyang Energy Co Ltd.","This project utilizes 540MW/1080MWh battery energy storage system connected to 1500MW PV plant, 500MW Wind farm and is to provide renewable integration services.
+
+On 16 July 2021, this project was announced.
+
+On 20 February 2022, construction commenced.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,1080,540,,,,2000,1500,500,,,,,Jiangsu Linyang Energy Co Ltd,,Jiangsu Linyang Energy Co Ltd,,,,,,,,
+14457,Luneng Group Zhejiang Supcon Geermu Wutumeiren Solar Energy Storage Project,鲁能浙江中控格尔木乌图美仁多能互补项目520MW/1000MWh储能项目,Financing secured / under construction,Geermu City|格尔木市,China,Qinghai,Energy Storage,Grid-scale Storage,,11/06/2021,,17/09/2021,,,,"520MW/1000MWh energy storage project located in Geermu City, Haixi Prefecture, Qinghai Province, China and developed by Qinghai Golmud Luneng New Energy Co Ltd, a subsidiary of Luneng Group Co Ltd and Zhejiang Supcon Solar Energy Technology Co Ltd.","This project utilizes 520MW/1000h battery energy storage system connected to 3300MW plant (including 300MW STEG plant)and is to provide renewable integration services.
+
+On 11 June 2021, this project was announced.
+
+On 17 September 2021, this project was under construction.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,1000,520,,,,3300,3300,,,,,,Luneng Group Co Ltd; Cosin Solar Technology Co Ltd,,Luneng Group Co Ltd; Cosin Solar Technology Co Ltd,,,,,,,,
+22239,State Grid Lusong Baiguan Chengjia Smart Energy Solar Energy Storage Project,国家电网有限公司株洲市芦淞区白关镇株洲成家（白关）220千伏智慧能源站远期5兆瓦分布式屋顶光伏配套511.35MW储能项目,Financing secured / under construction,Lusong District/芦淞区,China,Hunan,Energy Storage,Grid-scale Storage,,,,31/05/2022,,,,"511.35MW energy storage project located in Chengjia Smart Energy Station, Baiguan Town, Lusong District, Zhuzhou City, Hunan Province, China and developed by State Grid Corp of China.","The project utilizes a 511.35MW energy storage system connected to the 5MW State Grid Corp Lusong Baiguan Chengjia Smart Energy Station Rooftop PV Plant located in Chengjia Smart Energy Station, Baiguan Town, Lusong District, Zhuzhou City, Hunan Province, China. The project is used to provide renewables integration services.
+
+On 31 August 2022, 0.33MW solar part of the Chengjia Smart Energy Station was commissioned. BloombergNEF assumes the project had reached financial close three months prior to this date.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,1000,511.35,,,,5,5,,,,,,State Grid Corp of China,,State Grid Corp of China,,,,,,,,
+16633,Shanghai Electric Group Jiuquan Guazhou Mogao Energy Storage Project,瓜州睿储新能源有限公司酒泉市瓜州县500MW/1000MWh莫高储能电站项目,Financing secured / under construction,Guazhou County/瓜州县,China,Gansu,Energy Storage,Grid-scale Storage,,30/03/2021,,16/03/2022,,,,"500MW/1000MWh energy storage project located in Guazhou County, Jiuquan City, Gansu Province, China and developed by Guazhou Ruichu New Energy Co Ltd, an indirect subsidiary of Shanghai Electric Group Co Ltd.","On 30 March 2021, the project was announced.
+
+On 16 March 2022, this project was under construction.",System - System capacity,Batteries: Lithium-ion: Unclassified,1000,500,,2000,Chinese Yuan Renminbi,,,,,,,,Shanghai Electric Group Co Ltd,,Shanghai Electric Group Co Ltd,,,,,,,,
+16711,China General Nuclear Power Haixi Delingha Solar Energy Storage Project,中国广核集团有限公司海西州德令哈市200万千瓦光伏光热配套500MW/3000MWh储能项目,Financing secured / under construction,Delingha City/德令哈市,China,Qinghai,Energy Storage,Grid-scale Storage,,27/11/2021,,23/03/2022,,,,"500MW/3000MWh energy storage project located in Delingha City, Haixi Prefecture, Qinghai Province, China and developed by China General Nuclear Power Corp.","This project utilizes 500MW/3000MWh battery energy storage system connected to a 1600MW PV plant and a 400MW STEG palnt and is to provide renewable integration services.
+
+On 27 November 2021, this project was announced.
+
+On 23 March 2022, the plant was under construction.
+
+The project was slated to be commissioned by 31 December 2024.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,3000,500,,,,2000,2000,,,,,,China General Nuclear Power Corp,,China General Nuclear Power Corp,,,,,,,,
+18083,Shanxi Jinhai Xinzhou Yuanping Energy Storage Project,山西晋海清洁能源有限公司忻州市原平市500MW/1GWh共享储能电站项目,Financing secured / under construction,Yuanping City/原平市,China,Shanxi,Energy Storage,Grid-scale Storage,,09/05/2022,,05/09/2022,,,,"500MW/1000MWh energy storage project located in Yuanping Economic & Technological Development Zone, Yuanping City, Xinzhou City, Shanxi Province, China and developed by Shanxi Jinhai Clean Energy Co Ltd.","On 9 May 2022, this project was announced.
+
+On 5 September 2022, construction commenced.",System - System capacity,Batteries: Lithium-ion: Unclassified,1000,500,,2300,Chinese Yuan Renminbi,,,,,,,,Shanxi Jinhai Clean Energy Co Ltd,,Shanxi Jinhai Clean Energy Co Ltd,,,,,,,,
+19803,Xinjiang Guangdong Hydropower Xinjiang Kashi Bachu Solar Energy Storage Project,巴楚县粤水电能源有限公司喀什地区巴楚县200万千瓦光储一体化配套500MW/2000MWh储能项目,Financing secured / under construction,Bachu County/巴楚县,China,Xinjiang,Energy Storage,Grid-scale Storage,,,,28/09/2022,,,,"500MW/2000MWh energy storage project located in Bachu County, Kashi District, Xinjiang Autonomous Region, China and developed by Bachu Guangdong Hydropower Co Ltd, a subsidiary of Xinjiang Guangdong Hydropower Co Ltd.","This project utilizes a 500MW/2000MWh energy storage system connected to the 2,000MW AC (2,793.19MW DC) Xinjiang Guangdong Hydropower Xinjiang Kashi Bachu PV Plant Phase V located in Bachu County, Kashi District, Xinjiang Autonomous Region, China. The project is used to provide renewables integration services.
+
+On 28 September 2022, construction commenced.
+
+The project was slated to be commissioned by 31 December 2024.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,2000,500,,,,2000,2000,,,,,,Xinjiang Guangdong Hydropower Co Ltd,,Xinjiang Guangdong Hydropower Co Ltd,,,,,,,,
+19809,Guangdong Electric Power Kashi Shache Solar Energy Storage Project,粤电莎车综合能源有限公司新疆分公司莎车县200万千瓦光储一体化配套500兆瓦/2000兆瓦时储能项目,Financing secured / under construction,Shache County/莎车县,China,Xinjiang,Energy Storage,Grid-scale Storage,,,,28/09/2022,,,,"500MW/2000MWh energy storage project located in Shache County, Kashi District, Xinjiang Autonomous Region, China and developed by Yuedian Shache Comprehensive Energy Co Ltd, a subsidiary of Guangdong Electric Power Development Co Ltd.","This project utilizes a 500MW/2000MWh energy storage system connected to the 2000MW Guangdong Energy Group Kashi Shache PV Plant located in Shache County, Kashi District, Xinjiang Autonomous Region, China. The project is used to provide renewables integration services.
+
+On 28 September 2022, construction commenced.
+
+The project was slated to be commissioned by 31 December 2024.
+
+PowerChina Guizhou Engineering Corp Ltd won the bid for EPC.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,2000,500,,,,2000,2000,,,,,,Guangdong Electric Power Development Co Ltd,,Guangdong Electric Power Development Co Ltd,,,,,,,,
+21699,Gripalofo Energy Storage Baicheng Tongyu Energy Storage Project,格瑞帕洛孚储能科技（吉林）有限公司白城市通榆县500MW/500MWh全钒液流电池储能项目,Financing secured / under construction,Tongyu County/通榆县,China,Jilin,Energy Storage,Grid-scale Storage,,,,12/07/2022,,,,"500MW/500MWh energy storage project located in Tongyu County, Baicheng City, Jilin Province, China and developed by Gripalofo Energy Storage Technology Jilin Co Ltd.","This project utilizes a 500MW/500MWh energy storage system located in Tongyu County, Baicheng City, Jilin Province, China. The project is used to provide system capacity services.
+
+On 12 July 2022, construction commenced.
+
+Gripalofo Energy Storage Technology Jilin Co Ltd was contracted to be the Battery provider for the project.",System - System capacity,Flow batteries: Vanadium redox (VRB),500,500,,1000,Chinese Yuan Renminbi,,,,,,,,Gripalofo Energy Storage Technology Jilin Co Ltd,,Gripalofo Energy Storage Technology Jilin Co Ltd,Gripalofo Energy Storage Technology Jilin Co Ltd,,,,,,,
+10633,FPL Manatee Energy Center Solar Energy Storage Project,,Commissioned,Manatee County,United States,Florida,Energy Storage,Grid-scale Storage,,28/03/2019,,05/01/2021,13/12/2021,,,"409MW/900MWh energy storage project located in Manatee County, Florida, United States of America and developed by Florida Power & Light Co.","The project uses a 409MW/900MWh energy storage project connected to the 74.5MW FPL Manatee Energy Center PV Plant. The project will be used to deploy power when there is higher demand for electricity so Florida Power & Light Co can offset the need to run other power plants. 
+
+As of 28 March 2019, the project was announced. At this time, the project was slated to commission by 31 December 2021. 
+
+On 28 January 2021, the project was slated to be commissioned by 31 December 2021.
+
+On 26 April 2021, the project was slated to be commissioned by 30 November 2021.
+
+As of 24 June  2021, Irby Construction Co was awarded the construction contract on the project.
+
+On 13 December 2021, the project was commissioned.",System - System capacity; System - Renewables integration,Batteries: Lithium-ion: Unclassified,900,409,,,,74.5,74.5,,,,,,Florida Power & Light Co,,Florida Power & Light Co,,,,,,,,Florida Power & Light Co
+18227,PowerChina Renewable Energy Huangnan Jianzha Solar Energy Storage Project,中电建新能源集团有限公司青海黄南州尖扎40万千瓦“牧光储”一体化配套400MW/240MWh储能项目,Financing secured / under construction,Jianzha County/尖扎县,China,Qinghai,Energy Storage,Grid-scale Storage,,,,01/07/2022,,,,"400MW/240MWh energy storage project located in Jianzhatan Township, Jianzha County, Huangnan Prefecture, Qinghai Province, China and developed by PowerChina Renewable Energy Development Co Ltd.","This project utilizes 400MW/240MWh battery energy storage system connected to 400MW PV plant and is to provide renewable integration services.
+
+On 1 July 2022, construction commenced.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,240,400,,,,400,400,,,,,,PowerChina Renewable Energy Co Ltd,,PowerChina Renewable Energy Co Ltd,,,,,,,,
+20839,Zenobe Eccles Energy Storage Project,,Financing secured / under construction,,United Kingdom,Scotland,Energy Storage,Grid-scale Storage,,,,14/11/2022,,,,"400MW/800MWh energy storage project located in Scotland, United Kingdom and developed by Zenobe Energy Ltd.","This is a energy storage project developed by Zenobe Energy Ltd and located in Scotland, United Kingdom.
+
+On 14 November 2022, construction commenced.
+
+This project was slated to be commissioned by 30 June 2026.",Market - Price arbitrage; Market - Frequency regulation,Batteries: Lithium-ion: Unclassified,800,400,,,,,,,,,,,Zenobe Energy Ltd,,Zenobe Energy Ltd,,,,,,,,
+9533,Quinbrook Gemini Solar Energy Storage Project,,Financing secured / under construction,"Las Vegas, Clark County",United States,Nevada,Energy Storage,Grid-scale Storage,,16/07/2018,11/05/2020,21/04/2022,,,,"380MW/1416MWh energy storage portfolio located in Las Vegas, Clark County, Nevada, United States and developed by Quinbrook Infrastructure Partners LLC and Arevia Power.","The project uses 53,550 individual batteries totaling 380MW/1416MWh and is connected to the 966MW Quinbrook Gemini PV Portfolio. 
+
+On 16 July 2018, the project was announced. At this time, it was slated to commission by 31 January 2020. 
+
+As of 30 June 2019, the project was expected to begin construction by 31 October 2019 and slated to commission by 31 December 2023. The first phase of the project is expected to be completed by 31 December 2021. 
+
+As of 11 May 2020, the project was permitted.  
+
+As of 30 November 2020, construction commenced. At this time, the project was slated to commission by 30 November 2023.
+
+On 21 April 2022, a consortium of banks agreed to provide USD 1300.24m in debt financing for the building of the project.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,1416,380,,,,966,966,,,,,,Quinbrook Infrastructure Partners LLC; Arevia Power,,Quinbrook Infrastructure Partners LLC; Arevia Power,,Contemporary Amperex Technology Co Ltd,,,,,IHI Terrasun Solutions,NV Energy Inc
+17933,China Energy Engineering SASAC of Taian CAES Energy Storage Project Phase I,山东数科新能源有限公司中国能源建设集团华东建设投资有限公司泰安市泰山新能源发展有限公司泰安市350MW/1400MWh盐穴压缩空气储能创新示范工程一期,Financing secured / under construction,Taian City/泰安市,China,Shandong,Energy Storage,Grid-scale Storage,,22/02/2022,,28/09/2022,,,,"350MW/1400MWh compressed air energy storage project located in Taian City, Shandong Province, China and co-developed by Shandong Digital Technology New Energy Co Ltd, an indirect subsidiary of China Energy Engineering Corp Ltd, China Energy Engineering Group Eastern Construction & Investment Co Ltd and Taian Taishan New Energy Development Co Ltd, a subsidiary of SASAC of Taian City. Phase I of the 600MW/4800MWh China Energy Engineering SASAC of Taian CAES Energy Storage Project.","The project utilizes a 350MW/1400MWh compressed air energy storage system located in Taian City, Shandong Province, China. The project is used to provide system capacity services.
+
+On 22 February 2022, this project was announced.
+
+On 28 September 2022, this project was under construction.
+
+The project was slated to be commissioned by 31 December 2024.
+
+China Energy Engineering Corp Ltd provides operations and maintenance (O&M) service agreement for the project.",System - System capacity,Compressed air energy storage (CAES),1400,350,,2230,Chinese Yuan Renminbi,,,,,,,,SASAC of Taian City; China Energy Engineering Corp Ltd; China Energy Engineering Group Eastern Construction & Investment Co Ltd,,SASAC of Taian City; China Energy Engineering Corp Ltd; China Energy Engineering Group Eastern Construction & Investment Co Ltd,,,,,,,,
+17991,Minle Silk Road Wangneng Zhangye Minle Energy Storage Project Phase II,民乐县丝路网能绿色能源科技有限公司张掖市民乐县500MW/1000MWh共享储能电站项目二期350MW/700MWh共享储能电站,Financing secured / under construction,Minle County/民乐县,China,Gansu,Energy Storage,Grid-scale Storage,,,,18/04/2022,,,,"350MW/700MWh energy storage project located in Liuba Town, Minle County, Zhangye City, Gansu Province, China and developed by Minle Silk Road Wangneng Green Energy Technology Co Ltd. Phase II of the 500MW/1000MWh Minle Silk Road Wangneng Zhangye Minle Energy Storage Project.","The project utilizes a 350MW/700MWh energy storage system located in Liuba Town, Minle County, Zhangye City, Gansu Province, China. The project is used to provide system capacity services.
+
+On 18 April 2022, the project was under construction.
+
+The project was slated to be commissioned by 31 October 2022.",System - System capacity,Batteries: Lithium-ion: Unclassified,700,350,,1640,Chinese Yuan Renminbi,,,,,,,,Minle Silk Road Wangneng Green Energy Technology Co Ltd,,Minle Silk Road Wangneng Green Energy Technology Co Ltd,,,,,,,,
+18209,Vistra Moss Landing Energy Storage Project Phase III,,Financing secured / under construction,"Moss Landing, Monterey County",United States,California,Energy Storage,Grid-scale Storage,,24/01/2022,,12/07/2022,,,,"350MW/1400MWh energy storage project located in Moss Landing, Monterey County, California, United States of America and developed by Vistra Energy Corp.","On 24 January 2022, Vistra Energy Corp announced plans to develop a 350MW/1400MWh energy storage project located in Moss Landing, Monterey County, California, United States of America.
+
+On 12 July 2022, construction commenced.
+
+The project is slated to be commissioned by 30 June 2023.",System - System capacity,Batteries: Lithium-ion: Unclassified,1400,350,,,,,,,,,,,Vistra Corp,,Vistra Corp,,,,,,,,Pacific Gas and Electric Co
+21029,Axium Crimson Solar Energy Storage Project,,Commissioned,Riverside County,United States,California,Energy Storage,Grid-scale Storage,,,,31/08/2021,31/08/2022,,,"350MW/1400MWh energy storage project located in Riverside County, California, United States of America and developed by Recurrent Energy LLC.","This is a 350MW/1400MWh energy storage project connected with the 325MW NextEra Sonoran PV Plant developed by Recurrent Energy LLC and located in Riverside County, California, United States of America.
+
+On 31 August 2021, construction commenced.
+
+On 31 August 2022, the project was commissioned.",System - System capacity; System - Renewables integration,Batteries: Lithium-ion: Unclassified,1400,350,,,,325,325,,,,,,Recurrent Energy LLC; Axium Infrastructure Inc,,Recurrent Energy LLC,,,,,,,CSI Solar Co Ltd,Southern California Edison Co
+13175,Neoen Geelong Energy Storage Project Phase I,,Commissioned,Geelong,Australia,Victoria,Energy Storage,Grid-scale Storage,,07/04/2020,05/11/2020,25/02/2021,08/12/2021,,,"300MW/450MWh energy storage project located in the city of Geelong, state of Victoria, Australia and developed by Neoen SA. Phase I of the 600MW/1200MWh Neoen Geelong Energy Storage Project.","The project utilizes a 300MW/450MWh Tesla energy storage system located in the city of Geelong, state of Victoria, Australia. The project is used to provide frequency regulation and price arbitrage services.
+
+On 7 April 2020, this project was announced.
+
+On 5 November 2020, it was announced that France's Neoen SA had won a contract held by the Victoria government to install one of the world's biggest lithium-ion batteries in Australia after reaching a grid connection deal with the Australian Energy Market Operator. At the same day, Tesla Inc was contracted to be the battery provider and system integrator for the project.
+
+The 300MW/450MWh Victorian Big Battery will be located in the southeastern city of Geelong and use Tesla's Megapack technology. 
+
+On 25 February 2021, the project reached financial close. The project was funded by a combination of equity provided by Neoen and AUD 160m (USD 125.95m) senior debt facility provided by the Clean Energy Finance Corporation (CEFC), on behalf of the Australian Government.
+
+Tesla Inc and UGL Pty Ltd were contracted to be the EPC providers for the project.
+
+On 8 December 2021, the project was commissioned.",Market - Price arbitrage; Market - Frequency regulation,Batteries: Lithium-ion: Unclassified,450,300,,,,,,,,,,,Neoen SA,Clean Energy Finance Corp,Tesla Inc; Neoen SA,Tesla Inc,AusNet Services Ltd,,,,,Tesla Inc,AusNet Services Ltd
+15077,China National Energy Huadian Feicheng CAES Energy Storage Project Phase II,中储国能（山东）电力能源有限公司华电山东新能源有限公司泰安市肥城盐穴压缩空气储能调峰电站二期300MW/1800MWh,Financing secured / under construction,Feicheng City/肥城市,China,Shandong,Energy Storage,Grid-scale Storage,,12/02/2020,,24/09/2022,,,,"300MW/1800MWh compressed air energy storage project located in Feicheng City, Taian City, Shandong Province, China and co-developed by Huadian Shandong New Energy Co Ltd and China National Energy Shandong Power Energy Co Ltd. Phase II of the 310MW/1900MWh China National Energy Feicheng Compressed Air Energy Storage Project.","The project utilizes a 300MW/1800MWh compressed air energy storage system located in Feicheng City, Taian City, Shandong Province, China. The project is used to provide system capacity services.
+
+Institute of Engineering Thermophysics Chinese Academy of Sciences was disclosed as the software provider of the project.
+
+On 12 February 2020, this project was announced.
+
+On 24 September 2022, construction commenced.
+
+The project was slated to be commissioned by 31 December 2023.",System - System capacity,Compressed air energy storage (CAES),1800,300,,1536,Chinese Yuan Renminbi,,,,,,,,Huadian Shandong New Energy Co Ltd; China National Energy Shandong Power Energy Co Ltd,,Huadian Shandong New Energy Co Ltd; China National Energy Shandong Power Energy Co Ltd,,,,Institute of Engineering Thermophysics Chinese Academy of Sciences,,,,
+15123,Huaneng Hainan Gonghe Ecological Solar Power Park Solar Energy Storage Project,华能青海发电有限公司海南州共和县生态太阳能发电园区清洁供暖制氢一体化建设项目2000MW光伏电站配套储能300MW/1200MWh储能项目,Financing secured / under construction,Gonghe County/共和县,China,Qinghai,Energy Storage,Grid-scale Storage,,14/09/2021,,15/10/2021,,,,"300MW/1200MWh energy storage project located in Gonghe Ecological Solar Power Park, Gonghe County, Hainan Prefecture, Qinghai Province, China and developed by Huaneng Qinghai Power Generation Co Ltd.","This project utilizes 300MW/1200MWh battery energy storage system connected to 2000MW PV plant and is to provide renewable integration services.
+
+On 14 September 2021, this project was announced.
+
+On 15 October 2021, construction commenced.
+
+The project was slated to be commissioned by 31 December 2023.",System - Renewables integration,Batteries: Lithium-ion: Unclassified,1200,300,,,,2000,2000,,,,,,Huaneng Qinghai Power Generation Co Ltd,,Huaneng Qinghai Power Generation Co Ltd,,,,,,,,
+15457,China Three Gorges Fuyang Funan South Base Solar Wind Energy Storage Project I,三峡新能源发电(阜南)有限公司阜阳阜南县南部风光储基地配套300MW/600MWh储能电站项目一期,Commissioned,Funan County/阜南县,China,Anhui,Energy Storage,Grid-scale Storage,,,,22/10/2021,05/01/2023,,,"300MW/600MWh energy storage project located in Funan County, Fuyang City, Anhui Province, China and developed by China Three Gorges New Energy Power Generation Funan Co Ltd, a subsidiary of China Three Gorges Renewables Group Co Ltd. Phase I of the 450MW/900MWh China Three Gorges Fuyang Funan South Base Solar Wind Energy Storage Project.","This project utilizes 270MW/540MWh Lithium iron phosphate battery and 30MW/60MWh Fuyang Haina Na-ion battery energy storage system connected to the 650MW Fuyang Yingshang Hybrid Floating PV plant and 550.3MW Fuyang Funan South Base wind farm located in Funan County, Fuyang City, Anhui Province, China. The project is used to provide renewables integration services.
+
+On 22 October 2021, construction commenced.
+
+On 5 January 2023, the project was commissioned.
+
+On 10 October 2022, Anhui Electric Power Design Institute was contracted to be the EPC provider for the project.
+
+As of 14 October 2022, Fuyang Haina Technology Co Ltd was contracted to be the battery provider for the project.",System - Renewables integration,Batteries: Lithium-ion: Lithium iron phosphate (LFP); Batteries: Sodium nickel / aluminium chloride (ZEBRA),600,300,,,,1200.3,650,550.3,,,,,China Three Gorges Renewables Group Co Ltd,,China Three Gorges Renewables Group Co Ltd,Fuyang Haina Technology Co Ltd,,,,,,,
+16095,Hubei Chuyun Energy Storage Xiaogan Yingcheng CAES Demo Energy Storage Project,湖北楚韵储能科技有限责任公司孝感应城300MW/1500MWh压缩空气储能电站示范工程,Financing secured / under construction,Yingcheng City/应城市,China,Hubei,Energy Storage,Grid-scale Storage,,29/12/2021,,26/07/2022,,,,"300MW/1500MWh compressed air energy storage project located in Yingcheng City, Xiaogan City, Hubei Province, China and developed by Hubei Chuyun Energy Storage Technology Co Ltd, an indirect subsidiary of China Energy Engineering Corp Ltd, State Grid Integrated Energy Service Group Co Ltd and State Grid Hubei Electric Power Co Ltd.","The project utilizes a 300MW/1500MWh compressed air energy storage system located in Yingcheng City, Xiaogan City, Hubei Province, China. The project is used to provide system capacity services.
+
+On 29 December 2021, the project was announced.
+
+On 26 July 2022, construction commenced.
+
+China Energy Engineering Corp Ltd was disclosed as the software provider for the project.
+
+Central Southern China Electric Power Design Institute Power Engineering was disclosed as the EPC contractor for the project.
+
+The project was slated to be commissioned by 31 December 2023.",System - System capacity,Compressed air energy storage (CAES),1500,300,,1800,Chinese Yuan Renminbi,,,,,,,,State Grid Hubei Electric Power Co Ltd; China Energy Engineering Corp Ltd; State Grid Integrated Energy Service Group Co Ltd,,State Grid Hubei Electric Power Co Ltd; China Energy Engineering Corp Ltd; State Grid Integrated Energy Service Group Co Ltd,,,,China Energy Engineering Corp Ltd,,,,
+16329,China Energy Engineering Suzhou CSI Chaoyang Solar Wind CAES Project,中能建数字科技集团有限公司苏州阿特斯新能源发展股份有限公司朝阳市朝阳县风光储氢一体化项目300兆瓦级压缩空气储能电站,Financing secured / under construction,Chaoyang County/朝阳县,China,Liaoning,Energy Storage,Grid-scale Storage,,12/01/2022,,21/12/2022,,,,"300MW/1800MWh compressed air energy storage project located in Liucheng Economic Development Zone, Chaoyang County, Chaoyang City, Liaoning Province, China and co-developed by Suzhou CSI New Energy Development Co Ltd and China Energy Engineering Digital Technology Group Co Ltd, a subsidiary of China Energy Engineering Corp Ltd.","This project utilizes a 300MW/1800MWh compressed air energy storage system connected to the 300MW China Energy Engineering Chaoyang Hybrid PV Plant and 900MW China Energy Engineering Chaoyang Hybrid Wind Farm, and located in Chaoyang County, Chaoyang City, Liaoning Province, China. The project is used to provide renewable integration services.
+
+On 12 January 2022, the project was announced.
+
+On 21 December 2022, this project was under construction.
+
+The project was expected to be commissioned by 30 June 2025.",System - Renewables integration,Compressed air energy storage (CAES),1800,300,,2400,Chinese Yuan Renminbi,1200,300,900,,,,,Suzhou CSI New Energy Development Co Ltd; China Energy Engineering Corp Ltd,,Suzhou CSI New Energy Development Co Ltd; China Energy Engineering Corp Ltd,,,,,,,,
+17317,State Nuclear Power Investment Zaozhuang Tengzhou Binhu Energy Storage Project,源储（枣庄）新能源科技有限公司枣庄滕州滨湖300MW/600MWh独立储能示范项目,Financing secured / under construction,Tengzhou City/滕州市,China,Shandong,Energy Storage,Grid-scale Storage,,07/04/2022,,01/07/2022,,,,"300MW/600MWh energy storage project located in Binhu Town, Tengzhou City, Zaozhuang City, Shandong Province, China and developed by Yuanchu Zaozhuang New Energy Technology Co Ltd, an indirect subsidiary of State Nuclear Power Investment Corp Ltd.","This project utilizes a 300MW/600MWh energy storage system located in Binhu Town, Tengzhou City, Zaozhuang City, Shandong Province, China. The project is used to provide system capacity services.
+
+On 7 April 2022, this project was announced.
+
+On 1 July 2022, construction commenced.",System - System capacity,Batteries: Lithium-ion: Unclassified,600,300,,,,,,,,,,,State Nuclear Power Investment Corp Ltd,,State Nuclear Power Investment Corp Ltd,,,,,,,,
+17423,Nanfang Electronic Tiaofeng Tiaoping Foshan Nanhai Energy Storage Project,南方电网调峰调频（广东）储能科技有限公司佛山南海电网侧独立300MW/600MWh储能电站项目,Financing secured / under construction,Nanhai District/南海区,China,Guangdong,Energy Storage,Grid-scale Storage,,07/05/2022,,20/07/2022,,,,"300MW/600MWh energy storage project located in Xinjing Village, Shishan Town, Nanhai District, Foshan City, Guangdong Province, China and developed by Nanfang Electronic Tiaofeng Tiaoping (Guangdong) Energy Storage Technology Co Ltd, a subsidiary of Nanfang Electronic Tiaofeng Tiaoping Co Ltd.","This project utilizes a 300MW/600MWh energy storage system located in Nanhai District, Foshan City, Guangdong Province, China. The project is used to provide system capacity services.
+
+On 7 May 2022, this project was announced.
+
+On 20 July 2022, construction commenced.
+
+The project was expected to be commissioned by 31 December 2023.",System - System capacity,Batteries: Lithium-ion: Lithium iron phosphate (LFP),600,300,,1703.41,Chinese Yuan Renminbi,,,,,,,,Nanfang Electronic Tiaofeng Tiaoping Co Ltd,,Nanfang Electronic Tiaofeng Tiaoping Co Ltd,,,,,,,,
